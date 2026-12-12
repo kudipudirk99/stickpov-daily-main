@@ -1,6 +1,6 @@
 # Weekly reel batch (runs every Thursday morning IST)
 
-Goal: a **new reel every single day**. Make the reels for the coming **Saturday → Friday** (7 days, exactly one per day, no gaps), get the owner's OK, then schedule them on Instagram. Nothing gets posted without the owner's approval. Talk to the owner in Tenglish (Telugu + English mix); videos stay in English.
+Goal: a **new reel every single day, never a gap**. Make a reel for **every day from tomorrow through the Friday after the coming Saturday that has no post yet** (usually the 7 days Saturday → Friday, more if an earlier week left gaps; exactly one per day), get the owner's OK, then schedule them on Instagram. Nothing gets posted without the owner's approval. Talk to the owner in Tenglish (Telugu + English mix); videos stay in English.
 
 ## 1. Setup
 1. Attach the repo with `add_repo` (owner `kudipudirk99`, repo `stickpov-daily-main`, access `push`), then clone it to `/home/claude/stickpov-daily-main` as the tool result says.
@@ -8,7 +8,7 @@ Goal: a **new reel every single day**. Make the reels for the coming **Saturday 
 3. Read `README.md` fully (style guide, characters, voices, idea queue, used ideas, posting log).
 
 ## 2. Work out the dates
-- Target dates: the Saturday after today through the following Friday.
+- Target dates: every date from tomorrow through the Friday after the coming Saturday. Leftover unposted reels already in `reels/` (not yet on Instagram, no task scheduled) can fill a date if their facts are still correct; otherwise make a new reel. No date may stay empty.
 - Check what is already posted (Windsor.ai for Social Media `get_data`, connector `instagram`, fields `media_id, media_caption, media_permalink, timestamp`, `date_preset` `last_30dT`) and what is already scheduled (`list_triggers`, names start with `Stick POV: post`). Skip dates that already have a post scheduled.
 
 ## 3. Pick the ideas
