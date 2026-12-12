@@ -1,0 +1,10 @@
+uq1|0.95|dev|happy|sˈoʊld maɪ ˈoʊld sˈaɪkəl ˈɑːnlaɪn! fˈaɪv θˈaʊzənd ɹuːpˈiːz!
+uq2|0.95|scam|happy|sˈɜː, aɪ æm ˈɑːɹmi ˈɑːfɪsɚ. skˈæn maɪ kjˌuːˈɑːɹ kˈoʊd tə ɹᵻsˈiːv ðə mˈʌni!
+uq3|0.9|dev|happy|fɹˈiː mˈʌni! skˈænɪŋ!
+uq4|1.0|dev|nervous|wˈeɪt... pˈeɪɪŋ? bˌʌt aɪm ɹᵻsˈiːvɪŋ!
+uq5|0.9|scam|panic|sˈɜː, fˈæst fˈæst! ˈɛntɚ pˈɪn tə ɹᵻsˈiːv!
+uq6|1.0|amma|angry|stˈɑːp!
+uq7|0.95|amma|angry|tə ɹᵻsˈiːv mˈʌni, nˈoʊ skˈæn, nˈoʊ pˈɪn! pˈɪn mˈiːnz mˈʌni ɡˈoʊz ˈaʊt!
+uq8|1.2|dev|sweet|ˈʌmə... juː sˈeɪvd fˈaɪv θˈaʊzənd!
+uq9|1.1|rahul|sad|bɹˈoʊ... aɪ sˈoʊld maɪ bˈaɪk tʊ ɐn ˈɑːɹmi ˈɑːfɪsɚ. aɪ skˈænd hɪz kjˌuːˈɑːɹ!
+uq10|0.9|amma|panic|ɹɑːhˈuːl! kˈɔːl nˈaɪntiːn θˈɜːɾi, nˈaʊ!
