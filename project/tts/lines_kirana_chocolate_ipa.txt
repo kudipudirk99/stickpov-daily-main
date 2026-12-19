@@ -1,0 +1,10 @@
+kc1|0.95|dev|happy|wˈʌn mˈɪlk pˈækɪt, plˈiːz!
+kc2|1.05|uncle|plain|fˈɔːɹɾi ˈeɪt ɹuːpˈiːz.
+kc3|1.1|uncle|plain|nˈoʊ tʃˈeɪndʒ. tˈeɪk ɐ tʃˈɔːklət.
+kc4|1.05|dev|nervous|ɐɡˈɛn tʃˈɔːklət?
+kc5|0.95|dev|happy|tˈuː hˈʌndɹəd ɹuːpˈiːz ʌv ɹˈaɪs, plˈiːz. hˈɪɹ!
+kc6|0.9|uncle|angry|tʃˈɔːkləts?! ˈoʊnli kˈæʃ, sˈɜː!
+kc7|0.9|dev|angry|bˌʌt jˈuː ɡˈeɪv ðɛm tə miː!
+kc8|0.95|gf|happy|tʃˈɔːkləts! dˈiːl!
+kc9|1.15|uncle|cold|fˈaɪn... tˈeɪk ðə ɹˈaɪs.
+kc10|1.05|uncle|plain|ænd jʊɹ tʃˈeɪndʒ... wˈʌn tʃˈɔːklət.
