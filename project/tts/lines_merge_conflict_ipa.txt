@@ -1,0 +1,10 @@
+mc1|0.95|dev|happy|dʒˈʌst mˈɜːdʒɪŋ tˈuː bɹˈæntʃɪz. ˈiːzi!
+mc2|0.95|rahul|happy|aɪ mˈeɪd ðə bˈʌɾən blˈuː!
+mc3|1.0|gf|cold|aɪ tʃˈeɪndʒd ðə sˈeɪm lˈaɪn tə ɹˈɛd!
+mc4|0.95|clerk|angry|mˈɜːdʒ kˈɑːnflɪkt!
+mc5|0.95|dev|panic|hˈuː wˈɪnz?! blˈuː ɔːɹ ɹˈɛd?!
+mc6|1.0|clerk|plain|juː dɪsˈaɪd! ˈɛdɪt ðə fˈaɪl, ðɛn ɡˈɪt ˈæd ænd kəmˈɪt.
+mc7|1.0|dev|happy|fˈaɪn. aɪ tʃˈuːz... ɡɹˈiːn!
+mc8|0.95|rahul|panic|ɡɹˈiːn?! wˈaɪ ɡɹˈiːn?!
+mc9|1.15|mgr|cold|mˈeɪk ɪt blˈuː.
+mc10|1.15|dev|sad|mˈɜːdʒ kˈɑːnflɪkt... wɪð maɪ mˈænɪdʒɚ.
