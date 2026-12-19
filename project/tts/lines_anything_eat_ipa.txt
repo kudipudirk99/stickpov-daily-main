@@ -1,0 +1,14 @@
+ae1|1.0|dev|cute|bˈeɪb, wˌʌt duː juː wˈɑːnt tʊ ˈiːt?
+ae2|1.1|gf|sweet|ˈɛnɪθˌɪŋ! aɪ dˈoʊnt mˈaɪnd!
+ae3|1.0|dev|happy|hˈaʊ ɐbˌaʊt pˈiːtsə?
+ae4|1.1|gf|cold|tˈuː tʃˈiːzi.
+ae5|1.0|dev|plain|ˈɔːɹ bɪɹjˈɑːni?
+ae6|1.1|gf|cold|tˈuː hˈɛvi.
+ae7|0.9|dev|nervous|dˈoʊsə? bˈɜːɡɚ? nˈuːdəlz?
+ae8|1.1|gf|cold|nˈoʊ. nˈoʊ. nˈoʊ.
+ae9|0.9|dev|angry|ðˈɛn wˈʌt duː juː wˈɑːnt?!
+ae10|1.2|gf|sad|jʊɹ ʃˈaʊɾɪŋ æt miː...
+ae11|1.1|dev|sincere|sˈɑːɹi. juː tʃˈuːz. ˈɛnɪθˌɪŋ juː lˈaɪk.
+ae12|0.95|gf|happy|wˈʌn lˈɑːɹdʒ pˈiːtsə, plˈiːz!
+ae13|0.95|dev|panic|pˈiːtsə?! sˈɪɹiəsli?!
+ae14|1.0|gf|cute|wˈʌt? aɪ sˈɛd ˈɛnɪθˌɪŋ!
