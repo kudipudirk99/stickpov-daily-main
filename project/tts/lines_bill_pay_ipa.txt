@@ -1,0 +1,10 @@
+bp1|0.95|rahul|happy|bˈɛst dˈɪnɚɹ ˈɛvɚ! ˈɔːɹdɚ mˈoːɹ!
+bp2|0.95|client|nervous|ˈoʊ! mˈɑːm ɪz kˈɔːlɪŋ!
+bp3|0.95|clerk|panic|wˈɑːʃɹuːm! biː ɹˈaɪt bˈæk!
+bp4|1.05|rahul|nervous|bɹˈoʊ... aɪ fɚɡˈɑːt maɪ wˈɑːlɪt.
+bp5|0.9|dev|angry|ɐɡˈɛn?! ˈɛvɹi sˈɪŋɡəl tˈaɪm?!
+bp6|1.2|dev|sad|fˈaɪn... aɪl pˈeɪ.
+bp7|1.05|narr|plain|sˈɜː, ðə bˈɪl ɪz ɔːlɹˈɛdi pˈeɪd.
+bp8|0.95|rahul|happy|aɪ pˈeɪd, bɹˈoʊ! fˈɜːst tˈaɪm ˈɛvɚ!
+bp9|1.15|dev|sweet|ɹɑːhˈuːl... aɪm sˈoʊ pɹˈaʊd ʌv juː.
+bp10|0.95|rahul|happy|wɪð jʊɹ kˈɑːɹd. juː lˈɛft ɪt æt maɪ plˈeɪs!
