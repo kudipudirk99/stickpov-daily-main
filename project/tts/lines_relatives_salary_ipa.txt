@@ -1,0 +1,9 @@
+rs1|0.95|dev|happy|fɹˈiː wˈɛdɪŋ bɪɹjˈɑːni! bˈɛst dˈeɪ ˈɛvɚ!
+rs2|1.05|uncle|plain|sˈoʊ bˈeɪɾə... hˈaʊ mˈʌtʃ sˈæləɹi?
+rs3|1.05|dev|nervous|ˈʌ... ɪts... ɡˈʊd, ˈʌŋkəl.
+rs4|0.95|aunty|happy|ʃˈɑːɹmɑː dʒˈiːz sˈʌn ˈɜːnz fˈɪfti lˈɑːks!
+rs5|0.9|dev|angry|fˈaɪn! aɪ ˈɜːn wˈʌn kɹˈoːɹ!
+rs6|0.95|uncle|happy|wˈʌn kɹˈoːɹ?! bˈeɪɾə, lˈɛnd miː fˈɪfti θˈaʊzənd!
+rs7|0.95|aunty|sweet|pˈeɪ maɪ sˈʌnz kˈɑːlɪdʒ fˈiːz!
+rs8|0.9|dev|panic|oʊkˈeɪ oʊkˈeɪ! tɹˈuːθ! aɪm stˈɪl ɐn ˈɪntɜːn!
+rs9|1.15|dev|happy|fˈaɪnəli... pˈiːs. ænd bɪɹjˈɑːni.

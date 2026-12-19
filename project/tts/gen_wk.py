@@ -47,10 +47,13 @@ def synth(ipa, ls, ns, nw, out):
     x = np.array([ids], dtype=np.int64)
     a = sess.run(None, {"input": x, "input_lengths": np.array([x.shape[1]], dtype=np.int64),
                         "scales": np.array([inf["noise_scale"], ls, inf["noise_w"]], dtype=np.float32)})[0].squeeze()
+    if not np.all(np.isfinite(a)) or np.max(np.abs(a)) < 1e-4:
+        return False
     a = a / max(0.01, np.max(np.abs(a)))
     with wave.open(out, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR0)
         w.writeframes((np.clip(a, -1, 1) * 32767).astype(np.int16).tobytes())
+    return True
 
 def wav_len(p):
     with wave.open(p) as f: return f.getnframes() / f.getframerate()
@@ -64,13 +67,17 @@ def main():
         if only and name not in only: continue
         ns, nw, chain = EMO[emo]
         raw = os.path.join(HERE, f"raw_{name}.wav")
-        synth(ipa, float(ls), ns, nw, raw)
+        for k in range(4):   # the model sometimes returns silence/NaN: nudge the speed and retry
+            if synth(ipa, float(ls) * (1 + 0.03 * k), ns, nw, raw): break
+        else: sys.exit(f"{name}: model returned silence 4 times")
         rate, tempo = VOICE[voice]
         fx = f"asetrate={SR0}*{rate},aresample=44100,atempo={tempo:.4f}"
         af = ",".join(p for p in (fx, chain, POST) if p)
         out = os.path.join(HERE, f"{name}.wav")
         subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", raw, "-af", af, "-ac", "1", "-ar", "44100", out], check=True)
         os.remove(raw)
+        with wave.open(out) as f: pk = np.max(np.abs(np.frombuffer(f.readframes(f.getnframes()), np.int16)))
+        if pk == 0: sys.exit(f"{name}: silent after ffmpeg chain")
         print(f"{name} {wav_len(out):.2f}s  [{voice}/{emo}]")
 
 if __name__ == "__main__":
